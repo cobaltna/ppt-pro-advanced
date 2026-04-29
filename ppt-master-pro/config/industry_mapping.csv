@@ -1,0 +1,78 @@
+# Industry-to-PPT Style Mapping Configuration
+# This file provides PPT-specific adaptations for UI/UX styles
+
+# Format: Industry,UI_UX_Recommended_Style,PPT_Adaptation,Color_Override_Note,Font_Override_Note,Special_Rules
+
+# ============ FINANCE & BUSINESS ============
+Fintech (Banking),Minimalism + Trust & Authority,"Use clean layouts with security badges visible",Navy + Gold conveys trust,Professional serif titles,"Include security trust indicators"
+Fintech (Crypto),Glassmorphism + Dark Mode (OLED),"Adapt dark theme for projector compatibility",Dark tech colors with high contrast,Bold modern fonts,"Avoid pure black backgrounds (projector issues)"
+Financial Dashboard,Dark Mode (OLED) + Data-Dense,"Simplify charts for readability in PPT",High contrast data colors,Clear readable fonts,"Ensure chart labels are large enough"
+B2B SaaS Enterprise,Trust & Authority + Minimal,"Use corporate blue palette",Professional blue + neutral grey,Formal clear typography,"Add case study placeholders"
+Accounting/Consulting,Swiss Modernism 2.0 + Minimalism,"Use grid-based structured layouts",Navy + neutral tones,Traditional serif fonts,"Emphasize data accuracy"
+
+# ============ HEALTHCARE & MEDICAL ============
+Healthcare App,Neumorphism + Accessible & Ethical,"Remove soft shadows, keep accessibility",Calm blue + health green,Large readable type (16px+),"WCAG AAA compliance required"
+Medical Clinic,Accessible & Ethical + Minimalism,"Use clean medical aesthetic",Medical Blue (#0077B6) + White,Professional readable fonts,"Add appointment booking flow if applicable"
+Pharmacy,Flat Design + Accessible & Ethical,"Clear hierarchy for medication info",Pharmacy Green + Trust Blue,Functional clear fonts,"Include warning color for interactions"
+Dental Practice,Soft UI Evolution + Minimalism,Friendly professional aesthetic,Fresh Blue + Smile Yellow,Friendly professional fonts,"Before/after gallery layout"
+Mental Health Wellness,Neumorphism + Accessible & Ethical,"Calming reassuring design",Calm pastels + trust colors,Calming readable fonts,"Privacy-first messaging"
+
+# ============ TECHNOLOGY & SaaS ============
+SaaS (General),Glassmorphism + Flat Design,"Subtle gradients only (print-friendly)",Trust blue + accent contrast,Professional + hierarchy,"Feature-benefit layout pattern"
+Micro SaaS,Flat Design + Vibrant & Block,"Clean minimal with bold CTAs",Vibrant primary + white space,Bold clean typography,"Quick onboarding emphasis"
+AI/Chatbot Platform,AI-Native UI + Minimalism,"Modern tech aesthetic with subtle AI hints",Neutral + AI Purple (subtle),Modern clear fonts,"Streaming text animation notes (static alternative)"
+Tech Startup Landing,Motion-Driven + Vibrant & Block,"Convert motion to visual hierarchy",Bold primaries + accent contrast,Modern energetic fonts,"Video/demo placeholder guidance"
+Developer Tools,Minimalism + Dark Mode (OLED),"Code-friendly dark theme with syntax colors",Dark bg + syntax highlighting,Monospace code fonts,"Code snippet formatting"
+
+# ============ E-COMMERCE & RETAIL ============
+E-commerce (General),Vibrant & Block-based,"Product showcase grid layout",Brand primary + success green,Engaging clear hierarchy,"Card-based product layout"
+E-commerce Luxury,Liquid Glass + Glassmorphism,"Premium feel with subtle elegance",Premium colors + minimal accent,Elegant refined typography,"High-quality image emphasis"
+Retail/Fashion,Y2K Aesthetic + Vibrant & Block,"Trendy bold fashion aesthetic",Bold fashion colors,Expressive typography,"Large image showcase"
+Restaurant/Food,Vibrant + Motion-Driven,"Appetizing food-focused layout",Warm colors (orange red brown),Appetizing clear typography,"Menu/food image priority"
+
+# ============ EDUCATION & LEARNING ============
+Education,Claymorphism + Micro-interactions,"Remove animations, keep playful shapes",Playful colors + clear hierarchy,Friendly engaging fonts,"Gamification elements as static badges"
+Online Course Platform,Feature-Rich Showcase,"Learning path visualization",Progress green + friendly blues,Friendly readable fonts,"Progress indicator design"
+EdTech/K-12,Claymorphism + Playful,"Child-friendly colorful approach",Bright playful colors,Rounded friendly fonts,"Interactive element placeholders"
+
+# ============ CREATIVE & MEDIA ============
+Creative Agency,Brutalism + Motion-Driven,"Bold artistic static adaptation",Bold primaries + artistic freedom,Bold expressive typography,"Case study showcase layout"
+Portfolio/Personal,Motion-Driven + Minimalism,"Visual storytelling focus",Brand primary + artistic,Expressive variable typography,"Gallery grid layout"
+Photography Studio,Minimalism + Dark Mode,"Image-first dark background design",Black + white + minimal accent,Elegant minimal typography,"Full-bleed image layout"
+Music/Entertainment,Dark Mode (OLED) + Vibrant,"Concert/poster aesthetic",Dark + vibrant accents + album art,Modern bold typography,"Waveform/visual element suggestions"
+
+# ============ GOVERNMENT & PUBLIC SECTOR ============
+Government/Public,Accessible & Ethical + Minimalism,"Maximum accessibility compliance",Professional blue + high contrast,Clear large typography,"Keyboard navigation notes (adapted for PPT)"
+Legal Services,Trust & Authority + Minimalism,"Formal authoritative design",Navy Blue + Gold + White,Professional authoritative fonts,"Credential display emphasis"
+Non-Profit/NGO,Organic Biophilic + Minimalism,"Trust-building warm design",Earth tones + hope greens,Warm trustworthy fonts,"Impact statistics visualization"
+
+# ============ REAL ESTATE & CONSTRUCTION ============
+Real Estate,Glassmorphism + Minimalism,"Property showcase with trust signals",Trust Blue + Gold + White,Professional confident fonts,"3D property tour placeholder (use images)"
+Construction/Architecture,Minimalism + 3D & Hyperrealism,"Blueprint-inspired technical look",Grey + orange + blueprint blue,Professional bold fonts,"Project timeline visualization"
+Interior Design,Editorial Grid + Magazine,"Lifestyle magazine aesthetic",Warm neutrals + accent,Elegant editorial fonts,"Before/after room showcases"
+
+# ============ AUTOMOTIVE & TRANSPORTATION ============
+Automotive Dealership,Motion-Driven + 3D & Hyperrealism,"Car showcase with premium feel",Brand colors + metallic + dark/light,Bold confident fonts,"360 view placeholder (image sequence)"
+EV/Charging Infrastructure,Minimalism + Aurora UI,"Clean eco-tech aesthetic",Electric Blue + Green,Modern clear fonts,"Map/route visualization"
+Logistics/Delivery,Minimalism + Flat Design,"Tracking/status focused design",Blue + orange (tracking) + green,Clear functional fonts,"Real-time tracking map placeholder"
+
+# ============ TRAVEL & HOSPITALITY ============
+Travel/Tourism,Aurora UI + Motion-Driven,"Destination inspiration design",Vibrant destination + sky blue,Inspirational engaging fonts,"Itinerary/timeline layout"
+Hotel Hospitality,Liquid Glass + Minimalism,"Premium welcoming experience",Warm neutrals + Gold accents,Elegant welcoming fonts,"Room amenity gallery"
+Airline/A aviation,Minimalism + Data-Dense,"Flight info + status design",Airline brand colors + sky blue,Clear functional fonts,"Route map + status board"
+
+# = FITNESS & WELLNESS ============
+Fitness/Gym App,Vibrant + Dark Mode (OLED),"Energetic motivational design",Energetic orange + dark bg,Bold motivational fonts,"Progress ring/gamification elements"
+Yoga/Wellness Studio,Organic Biophilic + Minimalism,"Calming nature-inspired design",Earth greens + soft neutrals,Calming elegant fonts,"Breathing/meditation visual elements"
+Sports Team,AI-Native UI + Vibrant & Block,"Team spirit bold design",Team brand colors + energetic,Bold impactful fonts,"Score/stats visualization"
+
+# ============ INDUSTRIAL & MANUFACTURING ============
+Manufacturing,Data-Dense Dashboard + Minimalism,"Production metrics focus",Industrial grey + status colors,Clear technical fonts,"Production line visualization"
+Agriculture/Farm Tech,Organic Biophilic + Flat Design,"Nature-tech integration",Earth green + brown + sky blue,Clear informative fonts,"Sensor dashboard layout"
+Energy/Sustainability,Data-Dense + Heat Map,"Environmental data focus",Green + earth tones + alerts,Clear informative fonts,"Impact/progress metrics"
+
+# ============ GENERAL PURPOSE ============
+General Business,Minimalism + Flat Design,"Safe professional default",Professional blue + neutral grey,Clean professional fonts,"Standard corporate layout"
+Academic/Research,Accessible & Ethical + Data-Dense,"Publication-ready academic style",Conservative professional palette,Academic serif fonts,"Data visualization emphasis"
+Conference/Event,Hero-Centric + Feature-Rich,"Event promotion design",Event brand colors + energetic,Bold attention-grabbing fonts,"Schedule/speaker highlights"
+Startup Pitch,Motion-Driven + Vibrant & Block,"Investor pitch aesthetic",Bold innovative colors,Confident modern fonts,"Problem-solution-impact flow"
